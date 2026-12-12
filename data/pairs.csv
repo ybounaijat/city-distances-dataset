@@ -1,0 +1,66 @@
+slug,from_city,from_country_code,to_city,to_country_code,from_lat,from_lon,to_lat,to_lon,straight_line_km,straight_line_miles
+accra-to-kumasi,Accra,GH,Kumasi,GH,5.55602,-0.19690,6.68848,-1.62443,202,125.5
+amsterdam-to-brussels,Amsterdam,NL,Brussels,BE,52.37403,4.88969,50.85045,4.34878,173,107.5
+amsterdam-to-rotterdam,Amsterdam,NL,Rotterdam,NL,52.37403,4.88969,51.92250,4.47917,57,35.4
+athens-to-thessaloniki,Athens,GR,Thessaloníki,GR,37.98376,23.72784,40.64072,22.93493,303,188.3
+auckland-to-wellington,Auckland,NZ,Wellington,NZ,-36.84853,174.76349,-41.28664,174.77557,493,306.3
+bangkok-to-chiang-mai,Bangkok,TH,Chiang Mai,TH,13.75398,100.50144,18.79038,98.98468,583,362.3
+beijing-to-shanghai,Beijing,CN,Shanghai,CN,39.90750,116.39723,31.22222,121.45806,1068,663.6
+berlin-to-hamburg,Berlin,DE,Hamburg,DE,52.52437,13.41053,53.55073,9.99302,255,158.4
+berlin-to-munich,Berlin,DE,Munich,DE,52.52437,13.41053,48.13743,11.57549,505,313.8
+bogota-to-medellin,Bogotá,CO,Medellín,CO,4.60971,-74.08175,6.24500,-75.57151,245,152.2
+buenos-aires-to-rosario,Buenos Aires,AR,Rosario,AR,-34.61315,-58.37723,-32.94682,-60.63932,279,173.4
+cairo-to-alexandria,Cairo,EG,Alexandria,EG,30.06263,31.24967,31.20176,29.91582,180,111.8
+cape-town-to-johannesburg,Cape Town,ZA,Johannesburg,ZA,-33.92584,18.42322,-26.20227,28.04363,1262,784.2
+casablanca-to-marrakesh,Casablanca,MA,Marrakesh,MA,33.58831,-7.61138,31.63416,-7.99994,220,136.7
+chicago-to-detroit,Chicago,US,Detroit,US,41.85003,-87.65005,42.33143,-83.04575,384,238.6
+copenhagen-to-malmoe,Copenhagen,DK,Malmö,SE,55.67594,12.56553,55.60587,13.00073,28,17.4
+delhi-to-jaipur,Delhi,IN,Jaipur,IN,28.65195,77.23149,26.91962,75.78781,239,148.5
+doha-to-dubai,Doha,QA,Dubai,AE,25.28545,51.53096,25.07725,55.30927,381,236.7
+dubai-to-abu-dhabi,Dubai,AE,Abu Dhabi,AE,25.07725,55.30927,24.45118,54.39696,115,71.5
+dublin-to-cork,Dublin,IE,Cork,IE,53.33306,-6.24889,51.89797,-8.47061,219,136.1
+hong-kong-to-guangzhou,Hong Kong,HK,Guangzhou,CN,22.27832,114.17469,23.11667,113.25000,133,82.6
+houston-to-dallas,Houston,US,Dallas,US,29.76328,-95.36327,32.78306,-96.80667,363,225.6
+istanbul-to-ankara,Istanbul,TR,Ankara,TR,41.01384,28.94966,39.91987,32.85427,352,218.7
+istanbul-to-izmir,Istanbul,TR,İzmir,TR,41.01384,28.94966,38.41273,27.13838,328,203.8
+jakarta-to-bandung,Jakarta,ID,Bandung,ID,-6.21462,106.84513,-6.92222,107.60694,115,71.5
+lagos-to-abuja,Lagos,NG,Abuja,NG,6.45407,3.39467,9.05785,7.49508,537,333.7
+lima-to-cusco,Lima,PE,Cusco,PE,-12.04318,-77.02824,-13.53188,-71.96701,573,356.0
+lisbon-to-porto,Lisbon,PT,Porto,PT,38.72509,-9.14980,41.14850,-8.61097,273,169.6
+london-to-birmingham,London,GB,Birmingham,GB,51.50853,-0.12574,52.48142,-1.89983,163,101.3
+london-to-manchester,London,GB,Manchester,GB,51.50853,-0.12574,53.48095,-2.23743,262,162.8
+london-to-paris,London,GB,Paris,FR,51.50853,-0.12574,48.85341,2.34880,344,213.8
+los-angeles-to-las-vegas,Los Angeles,US,Las Vegas,US,34.05223,-118.24368,36.17497,-115.13722,368,228.7
+los-angeles-to-san-francisco,Los Angeles,US,San Francisco,US,34.05223,-118.24368,37.77493,-122.41942,559,347.3
+madrid-to-barcelona,Madrid,ES,Barcelona,ES,40.41650,-3.70256,41.38879,2.15899,504,313.2
+madrid-to-valencia,Madrid,ES,Valencia,ES,40.41650,-3.70256,39.47391,-0.37966,302,187.7
+manila-to-cebu-city,Manila,PH,Cebu City,PH,14.60420,120.98220,10.31672,123.89071,572,355.4
+marrakesh-to-agadir,Marrakesh,MA,Agadir,MA,31.63416,-7.99994,30.42018,-9.59815,203,126.1
+mexico-city-to-guadalajara,Mexico City,MX,Guadalajara,MX,19.42847,-99.12766,20.67738,-103.34749,462,287.1
+moscow-to-saint-petersburg,Moscow,RU,Saint Petersburg,RU,55.75204,37.61781,59.93863,30.31413,635,394.6
+mumbai-to-delhi,Mumbai,IN,Delhi,IN,19.07283,72.88261,28.65195,77.23149,1153,716.4
+nairobi-to-mombasa,Nairobi,KE,Mombasa,KE,-1.28333,36.81667,-4.05466,39.66359,442,274.6
+new-york-city-to-boston,New York City,US,Boston,US,40.71427,-74.00597,42.35843,-71.05977,306,190.1
+new-york-city-to-washington,New York City,US,Washington,US,40.71427,-74.00597,38.89511,-77.03637,328,203.8
+oslo-to-stockholm,Oslo,NO,Stockholm,SE,59.91273,10.74609,59.32938,18.06871,417,259.1
+paris-to-lyon,Paris,FR,Lyon,FR,48.85341,2.34880,45.74906,4.84789,393,244.2
+paris-to-marseille,Paris,FR,Marseille,FR,48.85341,2.34880,43.29695,5.38107,661,410.7
+rabat-to-casablanca,Rabat,MA,Casablanca,MA,34.01325,-6.83255,33.58831,-7.61138,86,53.4
+riyadh-to-jeddah,Riyadh,SA,Jeddah,SA,24.68773,46.72185,21.49012,39.18624,849,527.5
+rome-to-milan,Rome,IT,Milan,IT,41.89193,12.51133,45.46427,9.18951,479,297.6
+rome-to-naples,Rome,IT,Naples,IT,41.89193,12.51133,40.85216,14.26811,187,116.2
+santiago-to-valparaiso,Santiago,CL,Valparaíso,CL,-33.45694,-70.64827,-33.03600,-71.62963,103,64.0
+sao-paulo-to-rio-de-janeiro,São Paulo,BR,Rio de Janeiro,BR,-23.54750,-46.63611,-22.90642,-43.18223,360,223.7
+seoul-to-busan,Seoul,KR,Busan,KR,37.56600,126.97840,35.10168,129.03004,330,205.1
+singapore-to-kuala-lumpur,Singapore,SG,Kuala Lumpur,MY,1.28967,103.85007,3.14120,101.68653,316,196.4
+stockholm-to-gothenburg,Stockholm,SE,Gothenburg,SE,59.32938,18.06871,57.70716,11.96679,397,246.7
+sydney-to-brisbane,Sydney,AU,Brisbane,AU,-33.86785,151.20732,-27.46794,153.02809,733,455.5
+sydney-to-melbourne,Sydney,AU,Melbourne,AU,-33.86785,151.20732,-37.81400,144.96332,713,443.0
+tokyo-to-nagoya,Tokyo,JP,Nagoya,JP,35.68950,139.69171,35.18147,136.90641,259,160.9
+tokyo-to-osaka,Tokyo,JP,Osaka,JP,35.68950,139.69171,34.69379,135.50107,397,246.7
+toronto-to-montreal,Toronto,CA,Montréal,CA,43.65333,-79.38389,45.50884,-73.58781,503,312.5
+toronto-to-ottawa,Toronto,CA,Ottawa,CA,43.65333,-79.38389,45.41117,-75.69812,351,218.1
+vancouver-to-calgary,Vancouver,CA,Calgary,CA,49.24966,-123.11934,51.05011,-114.08529,674,418.8
+vienna-to-budapest,Vienna,AT,Budapest,HU,48.20849,16.37208,47.49835,19.04045,214,133.0
+vienna-to-prague,Vienna,AT,Prague,CZ,48.20849,16.37208,50.08804,14.42076,253,157.2
+warsaw-to-krakow,Warsaw,PL,Kraków,PL,52.22977,21.01178,50.06143,19.93658,252,156.6
