@@ -1,0 +1,125 @@
+{
+  "name": "City Distances Dataset",
+  "version": "1.0",
+  "released": "2026-12-10",
+  "page": "https://distancechecker.com/data/city-distances/",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "DistanceChecker. City Distances Dataset, version 1.0 (2026-12-10). https://distancechecker.com/data/city-distances/ City coordinates from GeoNames (https://www.geonames.org/), CC BY 4.0.",
+  "counts": {
+    "cities": 110,
+    "countries": 48,
+    "pairs": 65
+  },
+  "method": {
+    "coordinates": "City-centre coordinates from the GeoNames cities15000 dataset (CC BY 4.0), 5 decimal places.",
+    "distance": "Haversine great-circle distance on a sphere with the mean Earth radius 6371.0088 km, rounded to the nearest whole kilometre.",
+    "miles": "straight_line_km / 1.609344, rounded to one decimal place.",
+    "earth_model": "Sphere (Haversine). Within about 0.5% of a WGS 84 ellipsoidal (Vincenty) computation at these distances.",
+    "max_deviation_km": "0.499",
+    "verification": "Every straight_line_km in pairs.csv was recomputed from the coordinates in the same files during the build; the largest difference was 0.499 km (rounding to whole kilometres)."
+  },
+  "files": [
+    {
+      "name": "cities.csv",
+      "url": "https://distancechecker.com/data/city-distances/cities.csv",
+      "rows": 110,
+      "bytes": 4340,
+      "sha256": "8cf863bec2148929e132d3d6c1e97f59d473ddcfb495f8cf3c420fdd597b7313",
+      "columns": [
+        {
+          "name": "city",
+          "type": "text",
+          "description": "City name as used on the site."
+        },
+        {
+          "name": "country_code",
+          "type": "text",
+          "description": "ISO 3166-1 alpha-2 country code."
+        },
+        {
+          "name": "country",
+          "type": "text",
+          "description": "Country name in English."
+        },
+        {
+          "name": "latitude",
+          "type": "decimal",
+          "description": "City-centre latitude in decimal degrees, WGS 84, 5 decimal places."
+        },
+        {
+          "name": "longitude",
+          "type": "decimal",
+          "description": "City-centre longitude in decimal degrees, WGS 84, 5 decimal places."
+        }
+      ]
+    },
+    {
+      "name": "pairs.csv",
+      "url": "https://distancechecker.com/data/city-distances/pairs.csv",
+      "rows": 65,
+      "bytes": 5946,
+      "sha256": "2efc3d1cf79d5ea262f99305985d70bd1b98122b086cc835e87414fddbf06d9b",
+      "columns": [
+        {
+          "name": "slug",
+          "type": "text",
+          "description": "Site page identifier; the pair page is /distance/<slug>/ ."
+        },
+        {
+          "name": "from_city",
+          "type": "text",
+          "description": "First city, as in cities.csv."
+        },
+        {
+          "name": "from_country_code",
+          "type": "text",
+          "description": "ISO 3166-1 alpha-2 country code of the first city."
+        },
+        {
+          "name": "to_city",
+          "type": "text",
+          "description": "Second city, as in cities.csv."
+        },
+        {
+          "name": "to_country_code",
+          "type": "text",
+          "description": "ISO 3166-1 alpha-2 country code of the second city."
+        },
+        {
+          "name": "from_lat",
+          "type": "decimal",
+          "description": "Latitude of the first city, decimal degrees, WGS 84."
+        },
+        {
+          "name": "from_lon",
+          "type": "decimal",
+          "description": "Longitude of the first city, decimal degrees, WGS 84."
+        },
+        {
+          "name": "to_lat",
+          "type": "decimal",
+          "description": "Latitude of the second city, decimal degrees, WGS 84."
+        },
+        {
+          "name": "to_lon",
+          "type": "decimal",
+          "description": "Longitude of the second city, decimal degrees, WGS 84."
+        },
+        {
+          "name": "straight_line_km",
+          "type": "integer",
+          "description": "Great-circle distance in kilometres, rounded to the nearest whole kilometre."
+        },
+        {
+          "name": "straight_line_miles",
+          "type": "decimal",
+          "description": "The same distance in statute miles (km / 1.609344), one decimal place."
+        }
+      ]
+    }
+  ]
+}
