@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "City Distances Dataset"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+version: "1.0"
+date-released: 2026-12-10
+license: CC-BY-4.0
+url: "https://distancechecker.com/data/city-distances/"
+authors:
+  - name: "DistanceChecker"
+    website: "https://distancechecker.com/"
+references:
+  - type: dataset
+    title: "GeoNames cities15000"
+    url: "https://www.geonames.org/"
+    notes: "Source of the city-centre coordinates, CC BY 4.0."
